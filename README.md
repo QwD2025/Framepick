@@ -60,6 +60,6 @@ python -m PyInstaller Framepick.spec
 程序位于 `dist/Framepick`。设置环境变量 `FRAMEPICK_DATA` 可指定单独的配置目录，用于测试或迁移。
 
 ## 效果展示
-![播放1](docs/images/004.png)
+![播放1](docs/images/005.png)
 ![播放2](docs/images/002.png)
 ![时间点收藏](docs/images/003.png)
