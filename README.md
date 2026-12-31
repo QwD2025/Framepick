@@ -1,6 +1,6 @@
 # 拾帧 Framepick
 
-适用于 Windows x64 的本地视频与照片浏览器。
+GPT-6.2 Astra制作，适用于 Windows x64 的本地视频与照片短视频化播放器，随机视频随机时间点播放，可收藏视频及其时间点，并计算播放次数及其播放时间排行。
 
 ## 开始使用
 
@@ -58,3 +58,8 @@ python -m PyInstaller Framepick.spec
 ```
 
 程序位于 `dist/Framepick`。设置环境变量 `FRAMEPICK_DATA` 可指定单独的配置目录，用于测试或迁移。
+
+## 效果展示
+
+![播放2](docs/images/002.png)
+![时间点收藏](docs/images/003.png)
