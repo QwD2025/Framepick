@@ -1,0 +1,17 @@
+Framepick uses PySide6, Shiboken and Qt 6.10.3, distributed as separate
+replaceable shared libraries. https://www.qt.io/ and https://code.qt.io/
+Qt for Python sources: https://code.qt.io/cgit/pyside/pyside-setup.git/
+Qt module sources: https://code.qt.io/cgit/qt/
+Qt third-party notices: https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+The Qt multimedia plugin uses the FFmpeg libraries from the Qt distribution.
+https://ffmpeg.org/ and https://doc.qt.io/qt-6/qtmultimedia-attribution-ffmpeg.html
+The LGPL and GPL license texts accompany this distribution.
+
+Lucide icons are distributed with their license in assets/icons/LICENSE.
+https://lucide.dev/
+
+The Windows executable includes CPython and the PyInstaller bootloader.
+https://www.python.org/ and https://pyinstaller.org/
+
+The original coastal cover is a generated visual for Framepick.
